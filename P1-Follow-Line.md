@@ -1,0 +1,1 @@
+# Detectando la linea roja y sacando su centroide
