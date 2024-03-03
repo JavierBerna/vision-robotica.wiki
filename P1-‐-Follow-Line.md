@@ -34,6 +34,12 @@ La entrada del PD de velocidad lineal es el valor absoluto de la velocidad angul
 # 5. Versiones
 
 # 6. Tiempos
+| Circuito     | Tiempo    |
+|--------------|-----------|
+| Nurburging   | 1 min 5 s |
+| Simple       | 54 s      |
+| Montreal     | 2 min 12 s|
+| Montmelo     | 1 min 34 s|
 
 # 7. Conclusiones
 
