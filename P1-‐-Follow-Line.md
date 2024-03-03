@@ -44,5 +44,9 @@ La entrada del PD de velocidad lineal es el valor absoluto de la velocidad angul
 # 7. Conclusiones
 
 # 8. Videos
+Simple: https://youtu.be/l_i5rBDywQ8
+Montmelo: https://youtu.be/EcrBeE88NnQ
+Montreal: https://youtu.be/KrARgdzF3ck
+Nurburgring: https://youtu.be/35wVLdd8aHQ
 
 
