@@ -1,4 +1,4 @@
-En este ejercicio se quiere reconstruir una escena 3D empleando las imágenes capturadas por un robot equipado con un sistema de cámaras estéreo. El proceso de reconstrucción y el código generado se estructuran en varias fases descritas a continuación:
+En este ejercicio se quiere reconstruir una escena 3D empleando las imágenes capturadas por un robot equipado con un sistema de cámaras estéreo:
 
 ![Screenshot from 2024-04-01 20-42-33](https://github.com/JavierBerna/vision-robotica/assets/10074581/5d220330-e658-49fb-8e43-774c88264018)
 
