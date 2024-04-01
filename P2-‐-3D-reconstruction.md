@@ -25,5 +25,4 @@ Finalmente, los puntos 3D obtenidos se representan en el espacio 3D de la plataf
 ![Screenshot from 2024-04-01 20-43-57](https://github.com/JavierBerna/vision-robotica/assets/10074581/4e0d8d78-de9c-4c48-8284-611e53d6e0a0)
 
 # 8. Video
-[3D](https://youtu.be/MrDNERXIr34?si=1RISpaEkt_GZQmpM)
-[![3D](http://img.youtube.com/vi/MrDNERXIr34?si=1RISpaEkt_GZQmpM/0.jpg)](https://youtu.be/MrDNERXIr34?si=1RISpaEkt_GZQmpM "3D")
+[![P2 | 3D reconstruction](http://img.youtube.com/vi/MrDNERXIr34/0.jpg)](https://www.youtube.com/watch?v=MrDNERXIr34 "P2 | 3D reconstruction")
