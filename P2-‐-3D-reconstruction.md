@@ -26,3 +26,4 @@ Finalmente, los puntos 3D obtenidos se representan en el espacio 3D de la plataf
 
 # 8. Video
 [3D](https://youtu.be/MrDNERXIr34?si=1RISpaEkt_GZQmpM)
+[![3D](http://img.youtube.com/vi/MrDNERXIr34?si=1RISpaEkt_GZQmpM/0.jpg)](https://youtu.be/MrDNERXIr34?si=1RISpaEkt_GZQmpM "3D")
