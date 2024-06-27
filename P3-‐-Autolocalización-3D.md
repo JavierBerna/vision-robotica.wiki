@@ -3,6 +3,8 @@
 ## Introducción
 El proyecto tiene como objetivo realizar la calibración de una cámara y la detección de marcadores Aruco para la autolocalización de la cámara en un entorno 3D. La calibración se lleva a cabo mediante el tablero de "ajedrez" proporcionado por opencv. Y posteriormente, se realiza la detección de tags Aruco para determinar la posición y orientación de la cámara.
 
+El resultado obtenido muestra la orientación y el desplazamiento de la cámara continuamente, mediante la detección de dichos marcadores. Para lograr esto, se determinó la posición de la cámara en el espacio utilizando la técnica de Perspective-n-Point, identificando un marcador específico.
+
 ## Calibración de la Cámara
 ![Picture 2024-05-04 17-55-40](https://github.com/JavierBerna/vision-robotica/assets/10074581/b7196619-ce80-4992-b49a-e184a2fbdeee)
 
