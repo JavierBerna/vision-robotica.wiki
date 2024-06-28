@@ -29,6 +29,10 @@ Utilizando la función `cv2.solvePnP` y la detección del marcador, se determina
 - La información de la pose de los tags se traduce en la ubicación y orientación de la cámara en el espacio.
 - La orientación se representa visualmente mediante una pirámide 3D, mientras que la trayectoria de la cámara se registra para mostrar un rastro de movimiento.
 
+## Representación 3D
+![Example](https://github.com/JavierBerna/vision-robotica/assets/10074581/c8a8caa0-3a49-4196-8850-712157f12984)
+
+
 ## Conclusiones
 Añado un video con los resultados finales del programa.
 [P3](https://www.youtube.com/watch?v=iVzvgVNXprA&ab_channel=JavierBerna)
