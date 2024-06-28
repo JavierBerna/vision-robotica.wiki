@@ -1,5 +1,3 @@
-# Autolocalización 3D
-
 ## Introducción
 El proyecto tiene como objetivo realizar la calibración de una cámara y la detección de marcadores Aruco para la autolocalización de la cámara en un entorno 3D. La calibración se lleva a cabo mediante el tablero de "ajedrez" proporcionado por opencv. Y posteriormente, se realiza la detección de tags Aruco para determinar la posición y orientación de la cámara.
 
