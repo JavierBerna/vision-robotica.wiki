@@ -10,7 +10,7 @@ Pasos a seguir:
 4. Representación 3D
 
 ## Calibración de la Cámara
-![Picture 2024-05-04 17-55-40](https://github.com/JavierBerna/vision-robotica/assets/10074581/b7196619-ce80-4992-b49a-e184a2fbdeee)
+<img src="https://github.com/JavierBerna/vision-robotica/assets/10074581/bfa3a479-2b71-49c3-9bf9-cd4ca6c17ed6" width="800">
 
 Para calibrar la cámara, se emplean 26 imagenes tomadas con la webcam de un portatil. Se utiliza la biblioteca OpenCV para detectar las esquinas del tablero y calcular los parámetros intrínsecos, como la matriz de la cámara (K) y los coeficientes de distorsión. Estos parámetros se guardan en un fichero y se cargan cuando se va a realizar la detección. Los pasos para la calibración son:
 - Cargar las imágenes de calibración.
