@@ -5,6 +5,12 @@ El proyecto tiene como objetivo realizar la calibración de una cámara y la det
 
 El resultado obtenido muestra la orientación y el desplazamiento de la cámara continuamente, mediante la detección de dichos marcadores. Para lograr esto, se determinó la posición de la cámara en el espacio utilizando la técnica de Perspective-n-Point, identificando un marcador específico.
 
+Pasos a seguir:
+1. Calibración de la cámara
+2. Generación y detección de los Tags
+3. Autolocalización de la cámara
+4. Representación 3D
+
 ## Calibración de la Cámara
 ![Picture 2024-05-04 17-55-40](https://github.com/JavierBerna/vision-robotica/assets/10074581/b7196619-ce80-4992-b49a-e184a2fbdeee)
 
