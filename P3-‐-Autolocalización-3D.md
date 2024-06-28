@@ -39,4 +39,3 @@ Utilizando la función `cv2.solvePnP` y la detección del marcador, se determina
 ## Conclusiones
 Añado un video con los resultados finales del programa.
 [P3](https://www.youtube.com/watch?v=iVzvgVNXprA&ab_channel=JavierBerna)
-
