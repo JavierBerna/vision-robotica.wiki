@@ -1,7 +1,7 @@
 ## Introducción
-El proyecto tiene como objetivo realizar la calibración de una cámara y la detección de marcadores Aruco para la autolocalización de la cámara en un entorno 3D. La calibración se lleva a cabo mediante el tablero de "ajedrez" proporcionado por opencv. Y posteriormente, se realiza la detección de tags Aruco para determinar la posición y orientación de la cámara.
+El proyecto tiene como objetivo realizar la calibración de una cámara y la detección de marcadores Aruco para la autolocalización de una cámara en un entorno 3D. La calibración se lleva a cabo mediante el tablero de "ajedrez" proporcionado por opencv. Y posteriormente, se realiza la detección de tags Aruco para determinar la posición y orientación de la cámara.
 
-El resultado obtenido muestra la orientación y el desplazamiento de la cámara continuamente, mediante la detección de dichos marcadores. Para lograr esto, se determinó la posición de la cámara en el espacio utilizando la técnica de Perspective-n-Point, identificando un marcador específico.
+El resultado obtenido muestra la orientación y el desplazamiento de la cámara continuamente. Para lograr esto se determinó la posición de la cámara en el espacio utilizando la técnica de Perspective-n-Point, identificando un marcador específico.
 
 Pasos a seguir:
 1. Calibración de la cámara
@@ -12,7 +12,7 @@ Pasos a seguir:
 ## Calibración de la Cámara
 ![Picture 2024-05-04 17-55-40](https://github.com/JavierBerna/vision-robotica/assets/10074581/b7196619-ce80-4992-b49a-e184a2fbdeee)
 
-Para calibrar la cámara, se emplean 15 imagenes tomadas con la webcam de un portatil. Se utiliza la biblioteca OpenCV para detectar las esquinas del tablero y calcular los parámetros intrínsecos, como la matriz de la cámara (K) y los coeficientes de distorsión. Estos parámetros se almacenan para usarlos en correcciones futuras. Los pasos incluyen:
+Para calibrar la cámara, se emplean 26 imagenes tomadas con la webcam de un portatil. Se utiliza la biblioteca OpenCV para detectar las esquinas del tablero y calcular los parámetros intrínsecos, como la matriz de la cámara (K) y los coeficientes de distorsión. Estos parámetros se guardan en un fichero y se cargan cuando se va a realizar la detección. Los pasos para la calibración son:
 - Cargar las imágenes de calibración.
 - Detectar las esquinas del tablero de ajedrez en cada imagen.
 - Refinar las esquinas detectadas.
@@ -23,15 +23,14 @@ Para calibrar la cámara, se emplean 15 imagenes tomadas con la webcam de un por
 ![4x4_1000-39](https://github.com/JavierBerna/vision-robotica/assets/10074581/45577c6e-5c4c-49a3-8e58-0e7be46c70f9)
 
 Los marcadores Aruco, una variante de códigos QR, se utilizan para proporcionar puntos de referencia. Se identifican en tiempo real mediante opencv, los pasos a seguir son:
-- Se crea un diccionario Aruco con el patrón y tamaño esperado del tag.
-- A través de la cámara calibrada, se detectan las esquinas del tag y se determinan su identificador único.
-- Se calcula la posición relativa de cada tag.
+- Se crea un diccionario Aruco con el patrón y tamaño esperado del tag. Por ejemplo utilizando esta web: https://chev.me/arucogen/
+- Utilizando la cámara calibrada, se detectan las esquinas del tag y se determinan su identificador único con el metodo: `cv2.aruco.detectMarkers`
 
 ## Autolocalización de la Cámara
 Utilizando la función `cv2.solvePnP` y la detección del marcador, se determina la posición y orientación de la cámara en el espacio 3D:
-- Se calcula la pose (rotación y traslación) del marcador.
-- La información de la pose de los tags se traduce en la ubicación y orientación de la cámara en el espacio.
+- Se calcula la pose (rotación y traslación) de la cámara en relación con el marcador.
 - La orientación se representa visualmente mediante una pirámide 3D, mientras que la trayectoria de la cámara se registra para mostrar un rastro de movimiento.
+- El centro optico óptico se calcula utilizando `cv2.Rodrigues` y `-R.T @ tvec`
 
 ## Representación 3D
 ![Example](https://github.com/JavierBerna/vision-robotica/assets/10074581/c8a8caa0-3a49-4196-8850-712157f12984)
