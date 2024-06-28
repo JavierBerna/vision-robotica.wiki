@@ -33,9 +33,13 @@ Utilizando la función `cv2.solvePnP` y la detección del marcador, se determina
 - El centro optico óptico se calcula utilizando `cv2.Rodrigues` y `-R.T @ tvec`
 
 ## Representación 3D
-![Example](https://github.com/JavierBerna/vision-robotica/assets/10074581/c8a8caa0-3a49-4196-8850-712157f12984)
+Para mostrar los resultados, se representan en un espacio 3D el marcador y la cámara. La cámara tiene un rastro verde que indica sus ultimas 70 posiciones, y se dibuja una piramide inversa con la cima en el foco de la camara y orientada hacia el marcador aruco.
 
+![Example](https://github.com/JavierBerna/vision-robotica/assets/10074581/c8a8caa0-3a49-4196-8850-712157f12984)
+![Screenshot from 2024-06-29 00-20-01](https://github.com/JavierBerna/vision-robotica/assets/10074581/8f673221-d72f-417c-be06-65ade4fcd2e2)
 
 ## Conclusiones
-Añado un video con los resultados finales del programa.
-[P3](https://www.youtube.com/watch?v=iVzvgVNXprA&ab_channel=JavierBerna)
+Añado un video con los resultados finales del programa:
+
+
+[P3 | Autolocalización 3D](https://youtu.be/40LjzvYanok)
