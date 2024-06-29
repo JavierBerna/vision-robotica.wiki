@@ -38,8 +38,10 @@ Para mostrar los resultados, se representan en un espacio 3D el marcador y la c�
 ![Example](https://github.com/JavierBerna/vision-robotica/assets/10074581/c8a8caa0-3a49-4196-8850-712157f12984)
 ![Screenshot from 2024-06-29 00-20-01](https://github.com/JavierBerna/vision-robotica/assets/10074581/8f673221-d72f-417c-be06-65ade4fcd2e2)
 
-## Conclusiones
+## Resultados y Conclusiones
+La calibración y detección no me han resultado complejas, la mayor dificultad ha sido la representación 3D de la cámara y la baliza. Para la baliza decidi utilizar los marcadores Aruco debido a la integración existente en la biblioteca OpenCV, y su uso fue muy sencillo.
+
+Aunque el sistema de autolocalización funciono efectivamente en tiempo real, se nota cierto "nerviosismo" debido a que no se suaviza la posición actual de la cámara utilizando las posiciones anteriores, esto podria ser una mejora a futuro.
+
 Añado un video con los resultados finales del programa:
-
-
 [P3 | Autolocalización 3D](https://youtu.be/40LjzvYanok)
